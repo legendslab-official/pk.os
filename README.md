@@ -24,7 +24,7 @@ Developed by **The Legends Lab** (Punjab, Pakistan), PK.OS is built from the gro
 | **Memory (RAM)** | 2 GB | 4 GB or higher |
 | **Storage** | 15 GB available space | 30 GB+ SSD |
 | **Graphics** | Standard VGA / Integrated GPU | OpenGL 3.3+ compatible GPU |
-| **Boot Mode** | Live USB | Legacy BIOS / UEFI | UEFI (Secure Boot compatible) |
+| **Boot Mode** | Legacy BIOS / UEFI | UEFI (disable Secure Boot if needed) |
 
 ---
 
